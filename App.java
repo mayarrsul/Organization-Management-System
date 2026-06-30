@@ -1,15 +1,4 @@
 
-/*
-mayar alhassani
-id 446002675
-alanoud alharbi
-id 446002576
-group 9
-
-*/
-
-
-
 package app;
 import java.util.Scanner;
 
